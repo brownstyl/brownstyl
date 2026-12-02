@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./brownstyl_logo.gif" width="60%" alt="Gabriel Odeh Developer Banner"/>
+  <img src="./brownstyl_logo.gif" width="80%" alt="Gabriel Odeh Developer Banner"/>
 </p>
 
 <h1 align="center">Gabriel Odeh Onyedikachi (BrownStyl)</h1>
