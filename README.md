@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./brownstyl_logo.gif" width="60%" alt="Gabriel Odeh Developer Banner"/>
 </p>
@@ -73,8 +72,8 @@ I enjoy solving problems, understanding how systems work, and building practical
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brownstyl&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brownstyl&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brownstyl&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&cache_seconds=7200" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brownstyl&layout=compact&theme=github_dark&hide_border=true&cache_seconds=7200" alt="Top Languages"/>
 </p>
 
 <p align="center">
